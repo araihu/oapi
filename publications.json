@@ -114,16 +114,16 @@
         "version": null
       },
       {
-        "apiVersion": "0.45.0",
+        "apiVersion": "0.46.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "afa6ea1686ad9548b6027719ccaa593166adb390",
+        "commit": "dc7e8f46975a44d3ebd2c553ffd4d9f197aedd05",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
         "ref": "refs/heads/main",
         "repository": "https://github.com/araihu/oie.git",
-        "sha256": "2b638175523856f01d2b89f909e52c730650823e01296da76d85ad9df5cfbba4",
+        "sha256": "e71041979690ed7a4af250708113520111d0c930115c2e2c08310e6ec8a5f0ad",
         "sourcePath": "api/openapi.yaml",
         "spec": "engine",
         "version": null
@@ -189,8 +189,8 @@
         "version": null
       }
     ],
-    "fingerprint": "d7d1c163a1d6c5cc14eef8b306343230f9e327a1ceb05706da55cc9b731bab7e",
-    "generation": "build-yo2na87u",
+    "fingerprint": "dde0a1d3f09254d109f537d10f1237a3b0d780dbc2bfe714d14054488d38a6a5",
+    "generation": "build-0osdrcb_",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -331,7 +331,7 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "afa6ea1686ad9548b6027719ccaa593166adb390",
+          "refs/heads/main": "dc7e8f46975a44d3ebd2c553ffd4d9f197aedd05",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
@@ -345,7 +345,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-11-30T15:16:55.443022+00:00",
+    "publishedAt": "2026-11-30T22:37:35.261349+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
@@ -386,7 +386,7 @@
     },
     "schemaVersion": 1
   },
-  "checkedAt": "2026-11-30T15:17:26.654946+00:00",
+  "checkedAt": "2026-11-30T22:37:56.895972+00:00",
   "deployed": {
     "aliases": {
       "/catalogs/balemoh/specs/public/branches/main/": "/catalogs/balemoh/documents/public-next/",
@@ -502,16 +502,16 @@
         "version": null
       },
       {
-        "apiVersion": "0.45.0",
+        "apiVersion": "0.46.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "afa6ea1686ad9548b6027719ccaa593166adb390",
+        "commit": "dc7e8f46975a44d3ebd2c553ffd4d9f197aedd05",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
         "ref": "refs/heads/main",
         "repository": "https://github.com/araihu/oie.git",
-        "sha256": "2b638175523856f01d2b89f909e52c730650823e01296da76d85ad9df5cfbba4",
+        "sha256": "e71041979690ed7a4af250708113520111d0c930115c2e2c08310e6ec8a5f0ad",
         "sourcePath": "api/openapi.yaml",
         "spec": "engine",
         "version": null
@@ -577,8 +577,8 @@
         "version": null
       }
     ],
-    "fingerprint": "d7d1c163a1d6c5cc14eef8b306343230f9e327a1ceb05706da55cc9b731bab7e",
-    "generation": "build-yo2na87u",
+    "fingerprint": "dde0a1d3f09254d109f537d10f1237a3b0d780dbc2bfe714d14054488d38a6a5",
+    "generation": "build-0osdrcb_",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -719,7 +719,7 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "afa6ea1686ad9548b6027719ccaa593166adb390",
+          "refs/heads/main": "dc7e8f46975a44d3ebd2c553ffd4d9f197aedd05",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
@@ -733,7 +733,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-11-30T15:16:55.443022+00:00",
+    "publishedAt": "2026-11-30T22:37:35.261349+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
