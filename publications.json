@@ -42,7 +42,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "9de104981a3251973c48ae0be78a72a5304bbf2f",
+        "commit": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -177,7 +177,7 @@
         "apiVersion": "0.1.0",
         "audience": "public",
         "channel": "branch",
-        "commit": "c345e7a2c6a810068b4abb652f26ec62ce92c4be",
+        "commit": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3",
         "href": "/catalogs/xisnove/documents/public-next/",
         "key": "public-next",
         "project": "xisnove",
@@ -189,8 +189,8 @@
         "version": null
       }
     ],
-    "fingerprint": "882b399ab2aa48c822c4ef8db473bee54446d74c15c3e5d74df0a713ce7eaeaf",
-    "generation": "build-8982fjyw",
+    "fingerprint": "a1f6a09626c85190c5f521055652ee84b0d4cbd40a3d7927652bf6b4360543b6",
+    "generation": "build-j6jn2cg4",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -323,7 +323,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "9de104981a3251973c48ae0be78a72a5304bbf2f",
+          "refs/heads/main": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -339,13 +339,13 @@
           "refs/heads/main": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c"
         },
         "xisnove": {
-          "refs/heads/main": "c345e7a2c6a810068b4abb652f26ec62ce92c4be"
+          "refs/heads/main": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3"
         }
       },
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-01T19:30:49.609422+00:00",
+    "publishedAt": "2026-12-08T10:05:47.697495+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
@@ -386,7 +386,7 @@
     },
     "schemaVersion": 1
   },
-  "checkedAt": "2026-12-01T19:31:13.532696+00:00",
+  "checkedAt": "2026-12-08T10:06:38.811014+00:00",
   "deployed": {
     "aliases": {
       "/catalogs/balemoh/specs/public/branches/main/": "/catalogs/balemoh/documents/public-next/",
@@ -430,7 +430,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "9de104981a3251973c48ae0be78a72a5304bbf2f",
+        "commit": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -565,7 +565,7 @@
         "apiVersion": "0.1.0",
         "audience": "public",
         "channel": "branch",
-        "commit": "c345e7a2c6a810068b4abb652f26ec62ce92c4be",
+        "commit": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3",
         "href": "/catalogs/xisnove/documents/public-next/",
         "key": "public-next",
         "project": "xisnove",
@@ -577,8 +577,8 @@
         "version": null
       }
     ],
-    "fingerprint": "882b399ab2aa48c822c4ef8db473bee54446d74c15c3e5d74df0a713ce7eaeaf",
-    "generation": "build-8982fjyw",
+    "fingerprint": "a1f6a09626c85190c5f521055652ee84b0d4cbd40a3d7927652bf6b4360543b6",
+    "generation": "build-j6jn2cg4",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -711,7 +711,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "9de104981a3251973c48ae0be78a72a5304bbf2f",
+          "refs/heads/main": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -727,13 +727,13 @@
           "refs/heads/main": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c"
         },
         "xisnove": {
-          "refs/heads/main": "c345e7a2c6a810068b4abb652f26ec62ce92c4be"
+          "refs/heads/main": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3"
         }
       },
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-01T19:30:49.609422+00:00",
+    "publishedAt": "2026-12-08T10:05:47.697495+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
