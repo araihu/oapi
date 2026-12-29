@@ -42,7 +42,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "c49d20e0ba135c8574e53f918afaca84cf901ec9",
+        "commit": "39ee19627120afffadf62bce8d5c3abde6adebab",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -189,8 +189,8 @@
         "version": null
       }
     ],
-    "fingerprint": "818ceb6473e705877cfc56ed058aa26cbfdc12ef9ca0ff05730bcf3ba85d5ba3",
-    "generation": "build-x6adzazw",
+    "fingerprint": "699a7c4cb7a4c3dc846c2422d1fb54fd48452171cec2107d33be9cf14e19d785",
+    "generation": "build-sy85f05d",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -323,7 +323,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "c49d20e0ba135c8574e53f918afaca84cf901ec9",
+          "refs/heads/main": "39ee19627120afffadf62bce8d5c3abde6adebab",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -345,7 +345,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-29T19:23:29.604804+00:00",
+    "publishedAt": "2026-12-29T19:39:23.412210+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
@@ -386,7 +386,7 @@
     },
     "schemaVersion": 1
   },
-  "checkedAt": "2026-12-29T19:24:05.722224+00:00",
+  "checkedAt": "2026-12-29T19:40:30.908367+00:00",
   "deployed": {
     "aliases": {
       "/catalogs/balemoh/specs/public/branches/main/": "/catalogs/balemoh/documents/public-next/",
@@ -430,7 +430,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "c49d20e0ba135c8574e53f918afaca84cf901ec9",
+        "commit": "39ee19627120afffadf62bce8d5c3abde6adebab",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -577,8 +577,8 @@
         "version": null
       }
     ],
-    "fingerprint": "818ceb6473e705877cfc56ed058aa26cbfdc12ef9ca0ff05730bcf3ba85d5ba3",
-    "generation": "build-x6adzazw",
+    "fingerprint": "699a7c4cb7a4c3dc846c2422d1fb54fd48452171cec2107d33be9cf14e19d785",
+    "generation": "build-sy85f05d",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -711,7 +711,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "c49d20e0ba135c8574e53f918afaca84cf901ec9",
+          "refs/heads/main": "39ee19627120afffadf62bce8d5c3abde6adebab",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -733,7 +733,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-29T19:23:29.604804+00:00",
+    "publishedAt": "2026-12-29T19:39:23.412210+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
