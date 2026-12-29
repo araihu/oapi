@@ -42,7 +42,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
+        "commit": "e8bcd3ec3578f3529cb7b7855da4147f5e7165c0",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -114,16 +114,16 @@
         "version": null
       },
       {
-        "apiVersion": "0.46.0",
+        "apiVersion": "0.47.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "d243d2679c889bdc170716c4546a8de977e556b3",
+        "commit": "9896984572e3d43df212f46635801392f93d0d2b",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
         "ref": "refs/heads/main",
         "repository": "https://github.com/araihu/oie.git",
-        "sha256": "e71041979690ed7a4af250708113520111d0c930115c2e2c08310e6ec8a5f0ad",
+        "sha256": "78ecb59b6da20fbdec7c6b6be5b3d02831c1680c17be3ec79600a37dc15c6d9f",
         "sourcePath": "api/openapi.yaml",
         "spec": "engine",
         "version": null
@@ -162,7 +162,7 @@
         "apiVersion": "0.0.2",
         "audience": "local",
         "channel": "branch",
-        "commit": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c",
+        "commit": "662c25f48a5377f650248dc11da55c56e2112dc1",
         "href": "/catalogs/talaria-mem/documents/control-next/",
         "key": "control-next",
         "project": "talaria-mem",
@@ -177,7 +177,7 @@
         "apiVersion": "0.1.0",
         "audience": "public",
         "channel": "branch",
-        "commit": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3",
+        "commit": "428378a017b4645a49cdd8014a74730bf0554337",
         "href": "/catalogs/xisnove/documents/public-next/",
         "key": "public-next",
         "project": "xisnove",
@@ -189,8 +189,8 @@
         "version": null
       }
     ],
-    "fingerprint": "a1f6a09626c85190c5f521055652ee84b0d4cbd40a3d7927652bf6b4360543b6",
-    "generation": "build-j6jn2cg4",
+    "fingerprint": "654f7e775329a8c1899bd6ac7892e28d10da8fd809437cfd87ffcc44ed252099",
+    "generation": "build-kq8y2ds0",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -323,7 +323,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
+          "refs/heads/main": "e8bcd3ec3578f3529cb7b7855da4147f5e7165c0",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -331,21 +331,21 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "d243d2679c889bdc170716c4546a8de977e556b3",
+          "refs/heads/main": "9896984572e3d43df212f46635801392f93d0d2b",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
         "talaria-mem": {
-          "refs/heads/main": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c"
+          "refs/heads/main": "662c25f48a5377f650248dc11da55c56e2112dc1"
         },
         "xisnove": {
-          "refs/heads/main": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3"
+          "refs/heads/main": "428378a017b4645a49cdd8014a74730bf0554337"
         }
       },
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-08T10:05:47.697495+00:00",
+    "publishedAt": "2026-12-29T17:37:50.817746+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
@@ -386,7 +386,7 @@
     },
     "schemaVersion": 1
   },
-  "checkedAt": "2026-12-08T10:06:38.811014+00:00",
+  "checkedAt": "2026-12-29T17:38:16.693512+00:00",
   "deployed": {
     "aliases": {
       "/catalogs/balemoh/specs/public/branches/main/": "/catalogs/balemoh/documents/public-next/",
@@ -430,7 +430,7 @@
         "apiVersion": "0.1.1",
         "audience": "internal",
         "channel": "branch",
-        "commit": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
+        "commit": "e8bcd3ec3578f3529cb7b7855da4147f5e7165c0",
         "href": "/catalogs/manja/documents/management-next/",
         "key": "management-next",
         "project": "manja",
@@ -502,16 +502,16 @@
         "version": null
       },
       {
-        "apiVersion": "0.46.0",
+        "apiVersion": "0.47.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "d243d2679c889bdc170716c4546a8de977e556b3",
+        "commit": "9896984572e3d43df212f46635801392f93d0d2b",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
         "ref": "refs/heads/main",
         "repository": "https://github.com/araihu/oie.git",
-        "sha256": "e71041979690ed7a4af250708113520111d0c930115c2e2c08310e6ec8a5f0ad",
+        "sha256": "78ecb59b6da20fbdec7c6b6be5b3d02831c1680c17be3ec79600a37dc15c6d9f",
         "sourcePath": "api/openapi.yaml",
         "spec": "engine",
         "version": null
@@ -550,7 +550,7 @@
         "apiVersion": "0.0.2",
         "audience": "local",
         "channel": "branch",
-        "commit": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c",
+        "commit": "662c25f48a5377f650248dc11da55c56e2112dc1",
         "href": "/catalogs/talaria-mem/documents/control-next/",
         "key": "control-next",
         "project": "talaria-mem",
@@ -565,7 +565,7 @@
         "apiVersion": "0.1.0",
         "audience": "public",
         "channel": "branch",
-        "commit": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3",
+        "commit": "428378a017b4645a49cdd8014a74730bf0554337",
         "href": "/catalogs/xisnove/documents/public-next/",
         "key": "public-next",
         "project": "xisnove",
@@ -577,8 +577,8 @@
         "version": null
       }
     ],
-    "fingerprint": "a1f6a09626c85190c5f521055652ee84b0d4cbd40a3d7927652bf6b4360543b6",
-    "generation": "build-j6jn2cg4",
+    "fingerprint": "654f7e775329a8c1899bd6ac7892e28d10da8fd809437cfd87ffcc44ed252099",
+    "generation": "build-kq8y2ds0",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -711,7 +711,7 @@
           "refs/heads/main": "d5e7e97b61d45cb2e0ee971ee7262fa0d3cbfbac"
         },
         "manja": {
-          "refs/heads/main": "2de32d4f39a6afcf02018ced61d7bc3ca18e9e44",
+          "refs/heads/main": "e8bcd3ec3578f3529cb7b7855da4147f5e7165c0",
           "refs/tags/openapi/management/v0.1.0": "2afbe23abefed0d4feb2521e7cbb5c099098348e",
           "refs/tags/openapi/management/v0.1.1": "9031cb28421cbb963acb830d000455cdf0438589"
         },
@@ -719,21 +719,21 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "d243d2679c889bdc170716c4546a8de977e556b3",
+          "refs/heads/main": "9896984572e3d43df212f46635801392f93d0d2b",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
         "talaria-mem": {
-          "refs/heads/main": "677e0b5f6ffab60ece29b9bc18ff13945fd33e5c"
+          "refs/heads/main": "662c25f48a5377f650248dc11da55c56e2112dc1"
         },
         "xisnove": {
-          "refs/heads/main": "9f0517abcbfa196561c6f53ddc5e7d3e78ad99c3"
+          "refs/heads/main": "428378a017b4645a49cdd8014a74730bf0554337"
         }
       },
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-08T10:05:47.697495+00:00",
+    "publishedAt": "2026-12-29T17:37:50.817746+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
