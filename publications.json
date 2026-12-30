@@ -117,7 +117,7 @@
         "apiVersion": "0.48.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "79fa4ea5e1c697adc52a17e7d8592475d84b8e4b",
+        "commit": "51655cf22034e97a82c80f1141378aa290360e94",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
@@ -189,8 +189,8 @@
         "version": null
       }
     ],
-    "fingerprint": "f7a032b9e9fd17e3d1e20851b05abd8e5f5f49a28d57e1c29570eba1d64e8989",
-    "generation": "build-y8s_98y8",
+    "fingerprint": "f1544c5949f1df55cb3897ee611be880382d9b48c523fbaa4e7524088fb62cdc",
+    "generation": "build-plvn7em0",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -331,7 +331,7 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "79fa4ea5e1c697adc52a17e7d8592475d84b8e4b",
+          "refs/heads/main": "51655cf22034e97a82c80f1141378aa290360e94",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
@@ -345,7 +345,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-30T20:18:31.584212+00:00",
+    "publishedAt": "2026-12-30T20:51:40.298118+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
@@ -386,7 +386,7 @@
     },
     "schemaVersion": 1
   },
-  "checkedAt": "2026-12-30T20:18:52.299137+00:00",
+  "checkedAt": "2026-12-30T20:52:14.657558+00:00",
   "deployed": {
     "aliases": {
       "/catalogs/balemoh/specs/public/branches/main/": "/catalogs/balemoh/documents/public-next/",
@@ -505,7 +505,7 @@
         "apiVersion": "0.48.0",
         "audience": "local",
         "channel": "branch",
-        "commit": "79fa4ea5e1c697adc52a17e7d8592475d84b8e4b",
+        "commit": "51655cf22034e97a82c80f1141378aa290360e94",
         "href": "/catalogs/oie/documents/engine-next/",
         "key": "engine-next",
         "project": "oie",
@@ -577,8 +577,8 @@
         "version": null
       }
     ],
-    "fingerprint": "f7a032b9e9fd17e3d1e20851b05abd8e5f5f49a28d57e1c29570eba1d64e8989",
-    "generation": "build-y8s_98y8",
+    "fingerprint": "f1544c5949f1df55cb3897ee611be880382d9b48c523fbaa4e7524088fb62cdc",
+    "generation": "build-plvn7em0",
     "inputs": {
       "brandAssets": {
         "assets/brand/araihu.svg": "4cfd0b1f678fa9ef20a5c2241eeb3fcae235988f120fef07f42e3af962cf031b",
@@ -719,7 +719,7 @@
           "refs/heads/main": "7fc02c031232801af380f14bc6ec4acb89aee7de"
         },
         "oie": {
-          "refs/heads/main": "79fa4ea5e1c697adc52a17e7d8592475d84b8e4b",
+          "refs/heads/main": "51655cf22034e97a82c80f1141378aa290360e94",
           "refs/tags/openapi/engine/v0.30.0": "5756c61a61be02e71070eb24fab76ba937f6879c",
           "refs/tags/openapi/engine/v0.30.1": "604f2deab01720605f4d6f9feffbccb27109c6f1"
         },
@@ -733,7 +733,7 @@
       "renderer": "593430432664054466218f0336ba0904daea91407342624984e268bafe59db39"
     },
     "manjaRevision": "56318e36ec4d1afff6bf4592e38645ed75df78be",
-    "publishedAt": "2026-12-30T20:18:31.584212+00:00",
+    "publishedAt": "2026-12-30T20:51:40.298118+00:00",
     "releases": {
       "manja:refs/tags/openapi/management/v0.1.0": {
         "commit": "56318e36ec4d1afff6bf4592e38645ed75df78be",
